@@ -1,0 +1,47 @@
+# metriarc.github.io
+
+The public website for Metriarc, published with GitHub Pages at **https://metriarc.github.io**.
+
+| Page | Address |
+| --- | --- |
+| Home | https://metriarc.github.io |
+| Privacy policy | https://metriarc.github.io/privacy/ |
+
+The privacy policy is the one linked from Google Play and the App Store (including TestFlight).
+
+## What's here
+
+| Path | What |
+| --- | --- |
+| `index.html` | The home page |
+| `privacy/index.html` | The privacy policy for the Metriarc app |
+| `assets/site.css` | Shared styles: Metriarc brand colours, light and dark mode |
+| `assets/logo.svg`, `assets/logo-dark.svg` | The Metriarc logo, for light and dark backgrounds |
+| `assets/favicon.svg` | The browser tab icon |
+| `assets/Roboto-Variable.ttf` | The brand font, served from this site so pages load nothing from other websites. Licence: `assets/Roboto-licence-OFL.txt` (SIL Open Font License) |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are, without processing them |
+
+The pages are plain HTML and CSS, with no build step and no tracking or analytics.
+
+## Making changes
+
+1. Edit the HTML files.
+2. Open them in a browser to check how they look.
+3. Commit and push to `main`. GitHub Pages republishes the site, usually within a minute or two.
+
+When the privacy policy changes, also update its "Last updated" date.
+
+## Keeping the policy accurate
+
+The privacy policy describes how the app works today:
+
+- everything stays on the phone, encrypted;
+- the Android release build has no internet permission;
+- there's no analytics, advertising or crash reporting;
+- Android backups are excluded.
+
+If the app changes in a way that affects any of this, for example sync, accounts or crash reporting, update the policy **before** that version is released.
+
+## Contact
+
+ask.metriarc@gmail.com
