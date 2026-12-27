@@ -1,11 +1,11 @@
 # metriarc.github.io
 
-The public website for Metriarc, published with GitHub Pages at **https://metriarc.github.io**.
+The public website for Metriarc, published with GitHub Pages at **https://metriarc.org** (metriarc.github.io redirects there).
 
 | Page | Address |
 | --- | --- |
-| Home | https://metriarc.github.io |
-| Privacy policy | https://metriarc.github.io/privacy/ |
+| Home | https://metriarc.org |
+| Privacy policy | https://metriarc.org/privacy/ |
 
 The privacy policy is the one linked from Google Play and the App Store (including TestFlight).
 
@@ -20,6 +20,7 @@ The privacy policy is the one linked from Google Play and the App Store (includi
 | `assets/favicon.svg` | The browser tab icon |
 | `assets/Roboto-Variable.ttf` | The brand font, served from this site so pages load nothing from other websites. Licence: `assets/Roboto-licence-OFL.txt` (SIL Open Font License) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are, without processing them |
+| `CNAME` | Tells GitHub Pages to serve the site at metriarc.org. Its DNS is at Cloudflare, set to "DNS only" |
 
 The pages are plain HTML and CSS, with no build step and no tracking or analytics.
 
