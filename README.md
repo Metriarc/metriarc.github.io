@@ -31,6 +31,10 @@ The pages are plain HTML and CSS, with no build step and no tracking or analytic
 
 When the privacy policy changes, also update its "Last updated" date.
 
+**The app has its own copy of the privacy policy** (Settings > Privacy policy), in the private Metriarc/metriarc
+repo at `metriarc-app/lib/settings/privacy_policy.dart`. The two must always have identical wording: change both
+together. That repo's test `metriarc-app/test/privacy_policy_test.dart` compares them sentence by sentence.
+
 ## Keeping the policy accurate
 
 The privacy policy describes how the app works today:
