@@ -1,0 +1,22 @@
+# Checks before each commit to this public repo. Install once with: pre-commit install
+repos:
+  - repo: local
+    hooks:
+      # The app has its own copy of the privacy policy (in the private Metriarc/metriarc repo). The two must have
+      # identical wording, so change both together; this runs the app's comparison test.
+      - id: privacy-policy-matches-app
+        name: privacy policy matches the app's copy
+        language: system
+        entry: bash -c 'if [ ! -d ../metriarc/metriarc-app ]; then echo "Clone Metriarc/metriarc next to this repo
+          to check the privacy policy against the app."; exit 1; fi; cd ../metriarc/metriarc-app && flutter test
+          test/privacy_policy_test.dart'
+        pass_filenames: false
+        files: ^privacy/index\.html$
+      # This repo is public: commits must use the GitHub noreply address, never a personal email.
+      - id: noreply-author
+        name: commit email is the GitHub noreply address
+        language: system
+        entry: bash -c 'case "$(git config user.email)" in *@users.noreply.github.com) exit 0;; *) echo "Set this
+          repo to the GitHub noreply address first (git config user.email)."; exit 1;; esac'
+        pass_filenames: false
+        always_run: true

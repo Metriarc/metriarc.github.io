@@ -35,6 +35,12 @@ When the privacy policy changes, also update its "Last updated" date.
 repo at `metriarc-app/lib/settings/privacy_policy.dart`. The two must always have identical wording: change both
 together. That repo's test `metriarc-app/test/privacy_policy_test.dart` compares them sentence by sentence.
 
+**Checks before each commit** (`.pre-commit-config.yaml`; set up once with `pre-commit install`):
+
+- when `privacy/index.html` changes, the app's comparison test runs. It needs Metriarc/metriarc checked out next to
+  this repo;
+- every commit must use the GitHub noreply address, because this repo is public.
+
 ## Keeping the policy accurate
 
 The privacy policy describes how the app works today:
