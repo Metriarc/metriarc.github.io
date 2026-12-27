@@ -15,10 +15,11 @@ The privacy policy is the one linked from Google Play and the App Store (includi
 | --- | --- |
 | `index.html` | The home page |
 | `privacy/index.html` | The privacy policy for the Metriarc app |
-| `assets/site.css` | Shared styles: Metriarc brand colours, light and dark mode |
+| `assets/site.css` | Shared styles, built only from the design system's tokens: light (Ivory) and dark (Ocean) |
+| `assets/tokens.css` | The Metriarc design system's tokens. Generated in the private repo (`shared/design/tokens.css`) and copied here unchanged: don't edit it |
 | `assets/logo.svg`, `assets/logo-dark.svg` | The Metriarc logo, for light and dark backgrounds |
 | `assets/favicon.svg` | The browser tab icon |
-| `assets/Roboto-Variable.ttf` | The brand font, served from this site so pages load nothing from other websites. Licence: `assets/Roboto-licence-OFL.txt` (SIL Open Font License) |
+| `assets/Manrope-Variable.ttf` | Manrope, the design system's font, served from this site so pages load nothing from other websites. Licence: `assets/Manrope-licence-OFL.txt` (SIL Open Font License) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are, without processing them |
 | `CNAME` | Tells GitHub Pages to serve the site at metriarc.org. Its DNS is at Cloudflare, set to "DNS only" |
 

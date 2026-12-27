@@ -1,46 +1,12 @@
+/* Styles for metriarc.org. Every colour, size and radius comes from the Metriarc design system:
+   tokens.css is generated from its tokens and copied here unchanged (see README.md). Don't add colours here. */
+@import url("tokens.css");
+
 @font-face {
-  font-family: "Roboto";
-  src: url("Roboto-Variable.ttf") format("truetype");
-  font-weight: 100 900;
+  font-family: "Manrope";
+  src: url("Manrope-Variable.ttf") format("truetype");
+  font-weight: 400 600;
   font-display: swap;
-}
-
-:root {
-  --bg: #f7f4ee;
-  --card: #ffffff;
-  --text: #14262a;
-  --secondary: #4a5b5f;
-  --link: #106767;
-  --heading: #106767;
-  --line: #d8d3c8;
-  --panel: #eaf5f3;
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0a3b3b;
-    --card: #0f4747;
-    --text: #f7f4ee;
-    --secondary: #d3ece9;
-    --link: #7cc4bf;
-    --heading: #7cc4bf;
-    --line: #2a6b6b;
-    --panel: #0f4747;
-    color-scheme: dark;
-  }
-}
-
-:root[data-theme="dark"] {
-  --bg: #0a3b3b;
-  --card: #0f4747;
-  --text: #f7f4ee;
-  --secondary: #d3ece9;
-  --link: #7cc4bf;
-  --heading: #7cc4bf;
-  --line: #2a6b6b;
-  --panel: #0f4747;
-  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -49,44 +15,53 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 18px;
-  line-height: 1.6;
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.65;
 }
 
 main {
-  max-width: 720px;
+  max-width: var(--reading-max);
   margin: 0 auto;
-  padding: 32px 16px 64px;
+  padding: var(--space-7) var(--space-4) var(--space-10);
 }
 
+.logo { display: inline-block; }
 .logo img { height: 48px; width: auto; display: block; }
 .logo .dark { display: none; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .logo .light { display: none; }
   :root:not([data-theme="light"]) .logo .dark { display: block; }
 }
+:root[data-theme="dark"] .logo .light { display: none; }
+:root[data-theme="dark"] .logo .dark { display: block; }
 
-h1 { font-size: 36px; line-height: 1.2; margin: 32px 0 8px; font-weight: 600; }
-h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 8px; font-weight: 600; color: var(--heading); }
-p, li { margin: 0 0 12px; }
-ul { padding-left: 24px; margin: 0 0 12px; }
+h1 { font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; margin: var(--space-7) 0 var(--space-4); font-weight: 600; }
+h2 { font-size: 24px; line-height: 1.3; margin: var(--space-8) 0 var(--space-2); font-weight: 600; color: var(--brand); }
+p, li { margin: 0 0 var(--space-3); }
+ul { padding-left: var(--space-6); margin: 0 0 var(--space-3); }
+strong { font-weight: 600; }
 a { color: var(--link); text-underline-offset: 3px; }
-.updated { color: var(--secondary); font-size: 16px; margin: 0 0 24px; }
+a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: 2px; }
+.lede { color: var(--text-secondary); }
+.updated { color: var(--text-muted); font-size: 16px; margin: 0 0 var(--space-6); }
 
 .summary {
-  background: var(--panel);
-  border-left: 4px solid #178585;
-  border-radius: 8px;
-  padding: 16px 20px;
-  margin: 24px 0;
+  background: var(--surface-tinted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  margin: var(--space-6) 0;
 }
 .summary p:last-child { margin-bottom: 0; }
 
 footer {
-  border-top: 1px solid var(--line);
-  margin-top: 48px;
-  padding-top: 16px;
-  color: var(--secondary);
+  border-top: 1px solid var(--border);
+  margin-top: var(--space-9);
+  padding-top: var(--space-4);
+  color: var(--text-secondary);
   font-size: 16px;
 }
+footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); }
+footer li { margin: 0; }
+footer .note { color: var(--text-muted); margin: var(--space-3) 0 0; }
